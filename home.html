@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="assets/logo.png" type="image/x-icon">
+    <title>Payoo | login</title>
+    <!-- tailwind css -->
+         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+         <!-- daisy Ui -->
+          <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+          <!-- font Awesome -->
+           <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<!-- google font -->
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<style>
+    *{
+        font-family: "Open Sans", sans-serif;
+    }
+</style>
+
+</head >
+<body class="min-h-screen max-w-md bg-base-200 mx-auto">
+    <nav class="mt-8 sticky top-0 z-10">
+        <div class="navbar bg-base-100 shadow-sm">
+  <div class="navbar-start">
+   
+    <img class="max-w-[65px]" src="assets/logo.png" alt="">
+    <div class="extraTalk">
+        <ul >
+            <li  class="font-bold text-xl">$<span id="currentB">45000</span> </li>
+            <li class="text-gray-500">Available Balance</li>
+        </ul>
+    </div>
+  </div>
+ 
+  <div class="navbar-end" id="endNav">
+    <a class="btn text-gray-500"><i class="fa-solid fa-arrow-right-from-bracket "></i>  Log Out</a>
+  </div>
+</div>
+    </nav>
+
+<div class="rounded-md  bg-white shadow">
+    <section class="pt-[60px] max-w-[405px] mx-auto">
+    <h1 class="font-bold text-2xl">Welcome to Pay<span class="text-primary">o</span><samp class="text-primary">o</samp></h1>
+    <br>
+    <p class="text-gray-500">Enjoy easy and convenient financial services with us. Cashout charge is low and </p>
+</section>
+<section class="cardContainer grid grid-cols-3 gap-[16px] m-[24px] pb-[20px]">
+   <button id="addMoney" class=" btn flex-col rounded-xl h-full btn-soft border px-[10px] py-[20px] items-center border-gray-200 btn-primary  ">
+        <img class="max-w-[40px]" src="assets/opt-1.png" alt="" srcset="">
+        <p clas="text-[14px] ">Add Money</p>
+    </button>
+   <button id="cashOut" class=" btn flex-col rounded-xl h-full btn-soft border px-[10px] py-[20px] items-center border-gray-200 btn-primary ">
+        <img class="max-w-[40px] " src="assets/opt-2.png" alt="" srcset="">
+        <p clas="text-[14px] ">Cash Out</p>
+    </button>
+   <button id="transfer" class=" btn flex-col rounded-xl h-full btn-soft border px-[7px] py-[20px] items-center border-gray-200 btn-primary ">
+        <img class="max-w-[40px] " src="assets/opt-3.png" alt="" srcset="">
+        <p clas="text-[14px] ">Transfer Money</p>
+    </button>
+   <button id="getBonus" class=" btn flex-col rounded-xl h-full btn-soft border px-[10px] py-[20px] items-center border-gray-200 btn-primary ">
+        <img class="max-w-[40px] " src="assets/opt-4.png" alt="" srcset="">
+        <p clas="text-[14px] ">Get Bonus</p>
+    </button>
+   <button id="payBill" class="  btn flex-col rounded-xl h-full btn-soft border px-[10px] py-[20px] items-center border-gray-200 btn-primary ">
+        <img class="max-w-[40px] " src="assets/opt-5.png" alt="" srcset="">
+        <p clas="text-[14px] ">Pay Bill</p>
+    
+   </button>
+   <button id="transactions" class="  btn flex-col rounded-xl h-full btn-soft border px-[10px] py-[20px] items-center border-gray-200 btn-primary ">
+        <img class="max-w-[40px] " src="assets/opt-6.png" alt="" srcset="">
+        <p clas="text-[14px] ">Transactions</p>
+    </button>
+</section>
+</div>
+
+<!-- lower part -->
+ <section>
+    <h1 class="mx-[40px] mb-0 text-black font-bold text-[20px]">Cash Out</h1>
+    <div class="form pt-[20px] flex justify-center mb-[50px]">
+    <div class="card bg-base-100 w-full max-w-sm shrink-0 shadow rounded-2xl">
+      <div class="card-body">
+        <fieldset class="fieldset">
+          <label class="label text-[16px] text-black font-bold">Select A Bank</label>
+          <input type="text" id="number"  maxlength="11" class="input rounded-full text-[16px] p-6" placeholder="Select back" />
+          <br>
+          <label class="label text-[16px] text-black font-bold">Bank Account Number</label>
+          <input type="text" id="numberAgent"  maxlength="11" class="input rounded-full text-[16px] p-6" placeholder="Enter 11 digit account number" />
+          <br>
+          <label class="label text-[16px] text-black font-bold">Amount</label>
+          <input type="text" id="chashOutNumber"   class="input rounded-full text-[16px] p-6" placeholder="Enter amount to withdraw" />
+          <br>
+          <label class="label text-[16px] text-black font-bold">Pin Number</label>
+          
+          <input type="password" id="pin"  maxlength="4" class="input rounded-full text-[16px] p-6" placeholder="Pin Number" />
+          
+          <button  class="btn btn-primary mt-4 rounded-full text-[15px] btn-primary " id="getMoney">Withdraw Money</button>
+        </fieldset>
+      </div>
+    </div>
+</div>
+ </section>
+
+ </div>
+
+
+
+
+
+
+
+
+
+<script src="script/machine.js"></script>
+    <script src="script/home.js"></script>
+    <script src="script/cashout.js"></script>
+    
+</body>
+</html>
